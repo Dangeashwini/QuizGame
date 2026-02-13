@@ -1,0 +1,5 @@
+If FUN = 42 and SUN = 50, what is RUN?|B|44|46|48|50
+Find the next number: 3, 9, 27, 81, ?|B|A. 150|B. 243|C. 300|D. 250
+Find the odd one out: 2, 4, 8, 16, 33|D|A. 2|B. 4|C. 8|D. 33
+Rearrange letters “O T N I P” to form a word.|A|A. POINT|B. PINOT|C. PTION|D. NOPIT
+Find the missing letter: A, D, I, P, ?|B|W|Z|T|U

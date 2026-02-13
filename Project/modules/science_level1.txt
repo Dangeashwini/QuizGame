@@ -1,0 +1,5 @@
+Water freezes at what temperature (°C)?|C|A. 50°C|B. 10°C|C. 0°C|D. 100°C
+Which planet is closest to the Sun?|A|A. Mercury|B. Venus|C. Earth|D. Mars
+Which gas do humans exhale during respiration?|B|A. Oxygen|B. Carbon Dioxide|C. Nitrogen|D. Hydrogen
+The process of water changing into vapor is called?|A|A. Evaporation|B. Condensation|C. Freezing|D. Melting
+Which part of the plant conducts photosynthesis?|C|A. Root|B. Stem|C. Leaf|D. Flower

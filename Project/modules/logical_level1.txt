@@ -1,0 +1,5 @@
+Find the missing number: 2, 4, 8, 16, ?|C|A. 18|B. 20|C. 32|D. 30
+Which word does not belong with the others?|B|A. Inch|B. Kilogram|C. Centimeter|D. Meter
+If CAT = 24 and DOG = 26, what is BAT?|A|A. 23|B. 25|C. 27|D. 22
+Find the odd one out: Apple, Banana, Carrot, Mango|C|A. Apple|B. Banana|C. Carrot|D. Mango
+Which number should come next? 1, 4, 9, 16, ?|C|A. 20|B. 24|C. 25|D. 30
